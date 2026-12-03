@@ -89,3 +89,19 @@ Write a short result and link only evidence that exists. A passing browser check
 ## Later
 
 No follow-up is selected. After keeping `BRAND-001`, choose one next cycle: perhaps a brand story, a supported fit guide, or richer demo-bag behavior. Agree its scope and add one new spec ID at that time.
+
+
+## Review 1 — T-shirt research record
+
+- Research page: [public/research.html](public/research.html) (linked from the demo storefront navigation).
+- Research stylesheet: [public/research.css](public/research.css).
+- Storefront: [public/index.html](public/index.html). This is a classroom demo only; it does not take orders or payments.
+- Repository: https://github.com/GuilbertH19/is117-brand-studio.
+- Research issue: [#5 — Verify competitor research and publish the research page](https://github.com/GuilbertH19/is117-brand-studio/issues/5).
+- Related decision issue: [#1 — Confirm the target audience and early brand brief](https://github.com/GuilbertH19/is117-brand-studio/issues/1).
+- Pull request: [#6 — Add T-shirt competitor research page](https://github.com/GuilbertH19/is117-brand-studio/pull/6).
+- Sources checked: official UNIQLO, Hanes, and Everlane product pages on December 2, 2026. The research page records the displayed price/stock snapshots and links each original source.
+- Design connection: the comparison proposes a clear, practical product layout with visible sizing and verified product details. The two audience profiles and recommended everyday-student direction remain hypotheses, not confirmed learner choices or customer findings.
+- Peer response: not yet received. A classmate still needs to open an original source, explain who they think the page serves, and provide feedback that can be recorded in the related issue.
+- Publication: not yet verified. PR #6 is open for review; GitHub Pages publication depends on review, merge, and the repository's Pages configuration.
+- AI use: this page and its first draft were prepared with AI assistance. The learner should review the sources, correct the wording, and add their own observations before submission.
