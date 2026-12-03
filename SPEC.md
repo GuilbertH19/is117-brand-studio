@@ -90,7 +90,6 @@ Write a short result and link only evidence that exists. A passing browser check
 
 No follow-up is selected. After keeping `BRAND-001`, choose one next cycle: perhaps a brand story, a supported fit guide, or richer demo-bag behavior. Agree its scope and add one new spec ID at that time.
 
-
 ## Review 1 — T-shirt research record
 
 - Research page: [public/research.html](public/research.html) (linked from the demo storefront navigation).
