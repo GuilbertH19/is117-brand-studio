@@ -37,6 +37,11 @@
   margin-bottom: 2.5rem;
 }
 
+.decision-note p {
+  max-width: 900px;
+  margin-top: 0.75rem;
+}
+
 .peer-prompt > p {
   margin-top: 0.9rem;
 }
@@ -144,11 +149,6 @@
   padding: clamp(1.25rem, 3vw, 2rem);
   border-left: 4px solid var(--color-ink);
   background: var(--color-soft);
-}
-
-.decision-note p {
-  max-width: 900px;
-  margin-top: 0.75rem;
 }
 
 .finding-list {
