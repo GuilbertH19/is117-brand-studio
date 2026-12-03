@@ -101,6 +101,6 @@ No follow-up is selected. After keeping `BRAND-001`, choose one next cycle: perh
 - Pull request: [#6 — Add T-shirt competitor research page](https://github.com/GuilbertH19/is117-brand-studio/pull/6).
 - Sources checked: official UNIQLO, Hanes, and Everlane product pages on December 2, 2026. The research page records the displayed price/stock snapshots and links each original source.
 - Design connection: the comparison proposes a clear, practical product layout with visible sizing and verified product details. The two audience profiles and recommended everyday-student direction remain hypotheses, not confirmed learner choices or customer findings.
-- Peer response: not yet received. A classmate still needs to open an original source, explain who they think the page serves, and provide feedback that can be recorded in the related issue.
+- Peer response: not yet received. Dedicated peer-review issue: [#7 — Record an actual classmate review of the T-shirt research](https://github.com/GuilbertH19/is117-brand-studio/issues/7). A classmate still needs to open an original source, explain who they think the page serves, and provide actual feedback.
 - Publication: not yet verified. PR #6 is open for review; GitHub Pages publication depends on review, merge, and the repository's Pages configuration.
 - AI use: this page and its first draft were prepared with AI assistance. The learner should review the sources, correct the wording, and add their own observations before submission.
