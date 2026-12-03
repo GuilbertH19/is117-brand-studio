@@ -37,6 +37,10 @@
   margin-bottom: 2.5rem;
 }
 
+.peer-prompt > p {
+  margin-top: 0.9rem;
+}
+
 .research-heading h2 {
   margin-top: 0.8rem;
 }
@@ -122,8 +126,7 @@
 }
 
 .position-card > p:not(.research-index),
-.audience-card > p:not(.research-index, .audience-status),
-.peer-prompt > p {
+.audience-card > p:not(.research-index, .audience-status) {
   margin-top: 0.9rem;
 }
 
