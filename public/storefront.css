@@ -281,7 +281,7 @@
     border-color 160ms ease;
 }
 
-.retail-product-form .size-option:hover span {
+.retail-product-form .size-option:hover > :last-child {
   border-color: var(--retail-black);
 }
 
