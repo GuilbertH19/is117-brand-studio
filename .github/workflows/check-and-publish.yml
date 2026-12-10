@@ -1,3 +1,4 @@
+# Checks for storefront, shopping bag, and browser behavior.
 name: Check and publish
 
 on:
