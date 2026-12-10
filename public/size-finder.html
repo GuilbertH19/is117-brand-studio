@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Find a starting T-shirt size with the 809 fit helper."
+    />
+    <title>809 — Find your size</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="size-finder.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header wrap">
+      <a class="brand-link" href="index.html" aria-label="809 storefront home"
+        ><img
+          class="wordmark"
+          src="assets/wordmark.svg"
+          alt="809 wordmark"
+          width="175"
+          height="26"
+      /></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link" href="index.html">Shop</a>
+        <a class="nav-link" href="size-finder.html" aria-current="page"
+          >Find your size</a
+        >
+        <a class="nav-link" href="studio.html"
+          >Studio <span aria-hidden="true">↗</span></a
+        >
+        <a class="nav-link" href="research.html">Research</a>
+      </nav>
+      <a class="bag-link" href="index.html#demo-bag">Demo bag</a>
+    </header>
+
+    <main id="main" class="size-finder-page wrap">
+      <section class="finder-hero" aria-labelledby="finder-title">
+        <p class="eyebrow">
+          <span class="status-dot" aria-hidden="true"></span> 809 / Fit helper
+        </p>
+        <h1 id="finder-title">Find your<br />starting size.</h1>
+        <p class="finder-lede">
+          Choose the T-shirt size that already works for you, then tell us how
+          you like it to fit.
+        </p>
+      </section>
+
+      <section class="finder-layout" aria-label="Size recommendation tool">
+        <div class="finder-panel">
+          <p class="eyebrow">Two quick choices</p>
+          <h2>Start with what you know.</h2>
+          <p class="finder-copy">
+            The 809 demo does not yet have verified garment measurements. Height
+            and weight alone cannot tell us how a T-shirt will fit, so this
+            helper does not use them. It gives a general starting suggestion
+            from your usual T-shirt size and preferred fit, not an official 809
+            size recommendation.
+          </p>
+
+          <form id="size-finder-form" class="finder-form" novalidate>
+            <div class="finder-field">
+              <label for="usual-size"
+                >What T-shirt size usually fits you?</label
+              >
+              <select id="usual-size" name="usualSize" required>
+                <option value="">Choose your usual size</option>
+                <option value="S">Small (S)</option>
+                <option value="M">Medium (M)</option>
+                <option value="L">Large (L)</option>
+                <option value="XL">Extra Large (XL)</option>
+              </select>
+            </div>
+
+            <div class="finder-field">
+              <label for="fit-preference"
+                >How do you prefer your T-shirts to fit?</label
+              >
+              <select id="fit-preference" name="fitPreference" required>
+                <option value="">Choose your preferred fit</option>
+                <option value="closer">Closer to the body</option>
+                <option value="regular">Regular / familiar fit</option>
+                <option value="relaxed">Relaxed / more room</option>
+              </select>
+            </div>
+
+            <p id="size-finder-error" class="field-error" role="alert" hidden>
+              Choose your usual size and preferred fit to see a starting
+              suggestion.
+            </p>
+            <button class="button button-primary finder-submit" type="submit">
+              Suggest a starting size <span aria-hidden="true">↗</span>
+            </button>
+          </form>
+
+          <div
+            id="size-finder-result"
+            class="finder-result"
+            role="status"
+            aria-live="polite"
+            aria-atomic="true"
+            hidden
+          >
+            <p class="eyebrow">Your starting suggestion</p>
+            <p id="recommendation-size" class="recommendation-size"></p>
+            <p id="recommendation-note" class="recommendation-note"></p>
+            <a
+              id="suggested-product-link"
+              class="button button-secondary"
+              href="index.html#product-form"
+            >
+              Choose this size on the product page
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="finder-side-note">
+          <span class="section-number">A note on fit</span>
+          <h2>Use a shirt you already like as your reference.</h2>
+          <p>
+            For a more accurate match, compare the chest width and body length
+            of a T-shirt you own with the garment measurements supplied by a
+            brand. Those 809 measurements are not available yet, so check the
+            shirt in person before relying on this general suggestion.
+          </p>
+          <a href="index.html" class="finder-back-link">
+            Back to the white T-shirt <span aria-hidden="true">↗</span>
+          </a>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer wrap">
+      <p>809 <span class="footer-separator"> / </span> The white T-shirt</p>
+      <p class="footer-tagline">One color. One essential. 809.</p>
+      <a href="https://github.com/GuilbertH19/is117-brand-studio">
+        Repository ↗
+      </a>
+    </footer>
+  </body>
+</html>

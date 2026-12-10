@@ -36,6 +36,92 @@ test("positive: a shopper can choose sizes, add items, and empty the demo bag", 
   await expect(page.locator("#bag-count")).toHaveText("0");
 });
 
+test("size finder requires both choices before showing a suggestion", async ({
+  page,
+}) => {
+  await page.goto("/size-finder.html");
+  await page
+    .getByRole("button", { name: "Suggest a starting size", exact: false })
+    .click();
+  await expect(page.locator("#size-finder-error")).toBeVisible();
+  await expect(page.locator("#size-finder-result")).toBeHidden();
+});
+
+test("size finder still requires a fit preference when a usual size is selected", async ({
+  page,
+}) => {
+  await page.goto("/size-finder.html");
+  await page
+    .getByLabel("What T-shirt size usually fits you?")
+    .selectOption("M");
+  await page
+    .getByRole("button", { name: "Suggest a starting size", exact: false })
+    .click();
+  await expect(page.locator("#size-finder-error")).toBeVisible();
+  await expect(page.locator("#size-finder-result")).toBeHidden();
+});
+
+test("storefront navigation links to the size finder instead of the style guide", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await expect(
+    page
+      .getByRole("navigation", { name: "Main navigation" })
+      .getByRole("link", {
+        name: "Find your size",
+      }),
+  ).toHaveAttribute("href", "size-finder.html");
+  await expect(
+    page
+      .getByRole("navigation", { name: "Main navigation" })
+      .getByRole("link", {
+        name: "Style guide",
+      }),
+  ).toHaveCount(0);
+});
+
+test("size finder suggests from usual size and preferred fit, then carries it to the product page", async ({
+  page,
+}) => {
+  await page.goto("/size-finder.html");
+  await page
+    .getByLabel("What T-shirt size usually fits you?")
+    .selectOption("M");
+  await page
+    .getByLabel("How do you prefer your T-shirts to fit?")
+    .selectOption("relaxed");
+  await page
+    .getByRole("button", { name: "Suggest a starting size", exact: false })
+    .click();
+  await expect(page.locator("#recommendation-size")).toHaveText("L");
+  await page
+    .getByRole("link", { name: "Choose this size on the product page" })
+    .click();
+  await expect(page).toHaveURL(/size=L#product-form$/);
+  await expect(page.locator('input[name="size"][value="L"]')).toBeChecked();
+  await expect(page.locator("#bag-count")).toHaveText("0");
+});
+
+test("size finder keeps the usual size when a requested adjustment exceeds the available range", async ({
+  page,
+}) => {
+  await page.goto("/size-finder.html");
+  await page
+    .getByLabel("What T-shirt size usually fits you?")
+    .selectOption("S");
+  await page
+    .getByLabel("How do you prefer your T-shirts to fit?")
+    .selectOption("closer");
+  await page
+    .getByRole("button", { name: "Suggest a starting size", exact: false })
+    .click();
+  await expect(page.locator("#recommendation-size")).toHaveText("S");
+  await expect(page.locator("#recommendation-note")).toContainText(
+    "outside the sizes currently offered",
+  );
+});
+
 test("keyboard: the skip link reaches main and the size controls work without a mouse", async ({
   page,
 }) => {
@@ -57,7 +143,12 @@ test("keyboard: the skip link reaches main and the size controls work without a 
   await expect(page.locator("#bag-count")).toHaveText("1");
 });
 
-for (const route of ["/", "/styleguide.html", "/studio.html"]) {
+for (const route of [
+  "/",
+  "/size-finder.html",
+  "/styleguide.html",
+  "/studio.html",
+]) {
   test(`page integrity and automated accessibility: ${route}`, async ({
     page,
   }) => {

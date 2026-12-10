@@ -12,6 +12,12 @@
   const sizes = ["S", "M", "L", "XL"];
   const bag = [];
 
+  const requestedSize = new URLSearchParams(window.location.search).get("size");
+  if (sizes.includes(requestedSize)) {
+    form.querySelector(`input[name="size"][value="${requestedSize}"]`).checked =
+      true;
+  }
+
   const renderBag = () => {
     bagCount.textContent = String(bag.length);
     clearBag.disabled = bag.length === 0;
