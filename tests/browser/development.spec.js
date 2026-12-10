@@ -43,7 +43,7 @@ test("development refreshes saved HTML, CSS, JavaScript and assets; plain previe
     const originalTitle = await plain.title();
     await page.locator('input[name="size"][value="M"]').check();
     await page
-      .getByRole("button", { name: "Add to demo bag", exact: true })
+      .getByRole("button", { name: "Add to bag", exact: true })
       .click();
     await expect(page.locator("#bag-count")).toHaveText("1");
 
