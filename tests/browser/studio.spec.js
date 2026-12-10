@@ -5,9 +5,7 @@ test("negative: choosing no size explains the problem and keeps the bag empty", 
   page,
 }) => {
   await page.goto("/");
-  await page
-    .getByRole("button", { name: "Add to bag", exact: true })
-    .click();
+  await page.getByRole("button", { name: "Add to bag", exact: true }).click();
   await expect(page.locator("#size-error")).toBeVisible();
   await expect(page.locator("#size-error")).not.toBeEmpty();
   await expect(page.locator("#bag-count")).toHaveText("0");
@@ -28,9 +26,7 @@ test("positive: a shopper can choose sizes, add items, and empty the demo bag", 
     .getByRole("button", { name: "Add to bag", exact: true })
     .click();
   await expect(page.locator("#bag-count")).toHaveText("2");
-  await page
-    .getByRole("button", { name: "Empty bag", exact: true })
-    .click();
+  await page.getByRole("button", { name: "Empty bag", exact: true }).click();
   await expect(page.locator("#bag-count")).toHaveText("0");
   await page.reload();
   await expect(page.locator("#bag-count")).toHaveText("0");
