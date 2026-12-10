@@ -47,6 +47,34 @@ test("size finder requires both choices before showing a suggestion", async ({
   await expect(page.locator("#size-finder-result")).toBeHidden();
 });
 
+test("size finder still requires a fit preference when a usual size is selected", async ({
+  page,
+}) => {
+  await page.goto("/size-finder.html");
+  await page.getByLabel("What T-shirt size usually fits you?").selectOption("M");
+  await page
+    .getByRole("button", { name: "Suggest a starting size", exact: false })
+    .click();
+  await expect(page.locator("#size-finder-error")).toBeVisible();
+  await expect(page.locator("#size-finder-result")).toBeHidden();
+});
+
+test("storefront navigation links to the size finder instead of the style guide", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await expect(
+    page.getByRole("navigation", { name: "Main navigation" }).getByRole("link", {
+      name: "Find your size",
+    }),
+  ).toHaveAttribute("href", "size-finder.html");
+  await expect(
+    page.getByRole("navigation", { name: "Main navigation" }).getByRole("link", {
+      name: "Style guide",
+    }),
+  ).toHaveCount(0);
+});
+
 test("size finder suggests from usual size and preferred fit, then carries it to the product page", async ({
   page,
 }) => {
