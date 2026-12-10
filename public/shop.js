@@ -47,7 +47,7 @@
     bag.push(selected.value);
     renderBag();
     const itemWord = bag.length === 1 ? "item" : "items";
-    bagStatus.textContent = `Added a white T-shirt in size ${selected.value}. Your demo bag has ${bag.length} ${itemWord}.`;
+    bagStatus.textContent = `Added a white T-shirt in size ${selected.value}. Your bag has ${bag.length} ${itemWord}. This is a demo only.`;
   });
 
   form.addEventListener("change", () => {
@@ -61,7 +61,7 @@
     bag.length = 0;
     renderBag();
     bagStatus.textContent =
-      "Your demo bag is empty. Choose a size to try it again.";
+      "Your bag is empty. Choose a size to try the interaction again.";
     form.querySelector('input[name="size"]:checked')?.focus();
   });
 })();

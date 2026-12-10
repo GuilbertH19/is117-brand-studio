@@ -3,142 +3,158 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="809 — essential white T-shirts for everyday style."
-    />
-    <title>809 — The White T-Shirt</title>
+    <meta name="description" content="809 — one white T-shirt, kept simple." />
+    <meta name="theme-color" content="#ffffff" />
+    <title>809 — The White Tee</title>
     <link rel="icon" href="data:," />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="storefront.css" />
     <script src="shop.js" defer></script>
   </head>
-  <body>
+  <body class="retail-body">
     <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header wrap">
-      <a class="brand-link" href="index.html" aria-label="809 storefront home"
-        ><img
-          class="wordmark"
-          src="assets/wordmark.svg"
-          alt="809 wordmark"
-          width="175"
-          height="26"
-      /></a>
-      <nav class="main-nav" aria-label="Main navigation">
-        <a class="nav-link" href="index.html" aria-current="page">Shop</a>
-        <a class="nav-link" href="size-finder.html">Find your size</a>
-        <a class="nav-link" href="studio.html"
-          >Studio <span aria-hidden="true">↗</span></a
+
+    <header class="retail-header wrap">
+      <a class="retail-wordmark" href="index.html" aria-label="809 home">
+        <img src="assets/wordmark.svg" alt="809" width="112" height="20" />
+      </a>
+      <nav class="retail-nav" aria-label="Main navigation">
+        <a class="retail-nav-link" href="index.html" aria-current="page"
+          >Shop</a
         >
-        <a class="nav-link" href="research.html">Research</a>
+        <a class="retail-nav-link" href="size-finder.html">Find your size</a>
       </nav>
-      <a class="bag-link" href="#demo-bag" aria-label="View demo bag"
-        >Demo bag <span id="bag-count" class="bag-count">0</span></a
-      >
+      <a class="retail-bag" href="#demo-bag" aria-label="View demo bag">
+        <span>Bag</span>
+        <span id="bag-count" class="retail-bag-count">0</span>
+      </a>
     </header>
 
     <main id="main">
-      <section class="product-section wrap" aria-labelledby="product-title">
-        <div class="product-visual">
-          <div class="visual-label">
-            <span>809 / The essential</span><span>The original</span>
+      <section class="retail-hero wrap" aria-labelledby="product-title">
+        <div class="retail-image-column">
+          <div class="retail-image-topline">
+            <span>809 / No. 001</span>
+            <span>White T-shirt</span>
           </div>
-          <img
-            class="shirt-image"
-            src="assets/white-shirt.svg"
-            alt="Plain white, unbranded short-sleeved T-shirt"
-            width="800"
-            height="880"
-            fetchpriority="high"
-          />
-          <div class="image-caption">
-            <span>One product. Room for your point of view.</span
-            ><span aria-hidden="true">↙</span>
+          <div class="retail-product-image">
+            <img
+              class="shirt-image"
+              src="assets/white-shirt.svg"
+              alt="White short-sleeved T-shirt, shown on a white background"
+              width="800"
+              height="880"
+              fetchpriority="high"
+            />
+            <span class="image-index" aria-hidden="true">01</span>
+          </div>
+          <div class="retail-image-caption">
+            <span>ONE COLOR. ONE ESSENTIAL.</span>
+            <span>809 — 001</span>
           </div>
         </div>
-        <div class="product-information">
-          <p class="eyebrow">
-            <span class="status-dot" aria-hidden="true"></span> 809 / The
-            essential
+
+        <div class="retail-product-info">
+          <p class="retail-kicker">THE 809 COLLECTION <span>—</span> 001</p>
+          <h1 id="product-title">
+            The white tee,<br />
+            <em>without the noise.</em>
+          </h1>
+          <p class="retail-description">
+            One white T-shirt. A simple starting point for whatever the day
+            looks like.
           </p>
-          <h1 id="product-title">The white<br />essential.</h1>
-          <p class="product-intro">
-            One white T-shirt. Endless ways to wear it.
-          </p>
-          <p class="muted product-description">
-            Meet the 809 essential: a clean, classic white T-shirt made to fit
-            effortlessly into your everyday rotation.
-          </p>
-          <div class="price-row">
-            <p class="price">$28 <span>USD</span></p>
-            <span class="micro-label">Fictional demo price</span>
+
+          <div class="retail-price-row">
+            <div>
+              <span class="retail-overline">CLASS PROJECT / SAMPLE PRICE</span>
+              <p class="retail-price">$28 <span>USD</span></p>
+            </div>
+            <span class="retail-price-note">Prototype only</span>
           </div>
-          <form id="product-form" class="product-form" novalidate>
+
+          <form id="product-form" class="retail-product-form" novalidate>
             <fieldset aria-describedby="size-help size-error">
-              <legend>Choose a size</legend>
-              <p id="size-help" class="field-help">
-                Demo sizes: S, M, L, and XL.
+              <legend>Choose your size</legend>
+              <p id="size-help" class="retail-field-help">
+                Available demo sizes: S, M, L and XL.
               </p>
               <div class="size-options">
-                <label class="size-option"
-                  ><input type="radio" name="size" value="S" /><span
-                    >S</span
-                  ></label
-                >
-                <label class="size-option"
-                  ><input type="radio" name="size" value="M" /><span
-                    >M</span
-                  ></label
-                >
-                <label class="size-option"
-                  ><input type="radio" name="size" value="L" /><span
-                    >L</span
-                  ></label
-                >
-                <label class="size-option"
-                  ><input type="radio" name="size" value="XL" /><span
-                    >XL</span
-                  ></label
-                >
+                <label class="size-option">
+                  <input type="radio" name="size" value="S" />
+                  <span>S</span>
+                </label>
+                <label class="size-option">
+                  <input type="radio" name="size" value="M" />
+                  <span>M</span>
+                </label>
+                <label class="size-option">
+                  <input type="radio" name="size" value="L" />
+                  <span>L</span>
+                </label>
+                <label class="size-option">
+                  <input type="radio" name="size" value="XL" />
+                  <span>XL</span>
+                </label>
               </div>
               <p id="size-error" class="field-error" role="alert" hidden>
-                Choose a size before adding the shirt to your demo bag.
+                Choose a size before adding the shirt to your bag.
               </p>
             </fieldset>
-            <button class="button button-primary add-button" type="submit">
-              Add to demo bag <span aria-hidden="true">↗</span>
+            <button class="retail-add-button" type="submit">
+              Add to bag <span aria-hidden="true">↗</span>
             </button>
           </form>
-          <p class="demo-disclaimer">
-            A classroom interaction, using fictional product data. No order,
-            payment, or personal information is collected.
+
+          <p class="retail-size-prompt">
+            Not sure? <a href="size-finder.html">Find your starting size</a>
           </p>
-          <dl class="product-facts">
+
+          <div class="retail-product-meta">
             <div>
-              <dt>Color</dt>
-              <dd>White</dd>
+              <span>COLOR</span>
+              <strong>White</strong>
             </div>
             <div>
-              <dt>Brand</dt>
-              <dd>809</dd>
+              <span>BRAND</span>
+              <strong>809</strong>
             </div>
             <div>
-              <dt>Product claims</dt>
-              <dd>None supplied</dd>
+              <span>FORMAT</span>
+              <strong>Class prototype</strong>
             </div>
-          </dl>
+          </div>
+
+          <p class="retail-disclaimer">
+            This is a classroom shopping demo. The displayed price is fictional.
+            No orders, payments or personal information are collected.
+          </p>
+        </div>
+      </section>
+
+      <section class="retail-statement" aria-labelledby="statement-title">
+        <div class="wrap retail-statement-inner">
+          <p class="retail-kicker">THE 809 IDEA / 001</p>
+          <h2 id="statement-title">
+            Keep the shirt simple.<br />
+            <em>Make the rest your own.</em>
+          </h2>
+          <a class="retail-text-link" href="size-finder.html">
+            A little help with sizing <span aria-hidden="true">↗</span>
+          </a>
         </div>
       </section>
 
       <section
         id="demo-bag"
-        class="bag-section wrap"
+        class="retail-bag-section wrap"
         aria-labelledby="bag-title"
       >
-        <div>
-          <p class="eyebrow">A small working interaction</p>
-          <h2 id="bag-title">Your demo bag.</h2>
+        <div class="retail-bag-heading">
+          <p class="retail-kicker">YOUR SELECTION</p>
+          <h2 id="bag-title">The bag.</h2>
         </div>
-        <div class="bag-details">
+        <div class="retail-bag-content">
           <p
             id="bag-status"
             class="bag-message"
@@ -146,39 +162,33 @@
             aria-live="polite"
             aria-atomic="true"
           >
-            Your demo bag is empty. Choose a size to try it.
+            Your bag is empty. Choose a size to try the interaction.
           </p>
           <ul id="bag-items" class="bag-items"></ul>
-          <button id="clear-bag" class="text-button" type="button" disabled>
-            Empty demo bag
-          </button>
-          <p class="field-help">
-            The bag resets when this page reloads. There is no checkout.
-          </p>
-        </div>
-      </section>
-
-      <section class="starter-next wrap" aria-labelledby="next-title">
-        <p class="eyebrow">For the person building this site</p>
-        <h2 id="next-title">The shirt stays.<br />The story is your work.</h2>
-        <div>
-          <p>
-            Need help choosing a starting size? Use the 809 fit helper to start
-            with your usual T-shirt size and the fit you prefer.
-          </p>
-          <a class="button button-secondary" href="size-finder.html"
-            >Find your size <span aria-hidden="true">↗</span></a
+          <button
+            id="clear-bag"
+            class="retail-clear-button"
+            type="button"
+            disabled
           >
+            Empty bag
+          </button>
+          <p class="retail-bag-note">
+            This prototype bag resets when the page reloads. There is no
+            checkout.
+          </p>
         </div>
       </section>
     </main>
 
-    <footer class="site-footer wrap">
-      <p>809 <span class="footer-separator"> / </span> The white T-shirt</p>
-      <p class="footer-tagline">One color. One essential. 809.</p>
-      <a href="https://github.com/kaw393939/is117-brand-studio#readme"
-        >Project README <span aria-hidden="true">↗</span></a
-      >
+    <footer class="retail-footer">
+      <div class="wrap retail-footer-inner">
+        <a class="retail-footer-mark" href="index.html" aria-label="809 home"
+          >809</a
+        >
+        <p>ONE COLOR. ONE ESSENTIAL.</p>
+        <a href="size-finder.html">Find your size ↗</a>
+      </div>
     </footer>
   </body>
 </html>

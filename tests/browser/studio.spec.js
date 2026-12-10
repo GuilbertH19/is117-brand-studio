@@ -5,9 +5,7 @@ test("negative: choosing no size explains the problem and keeps the bag empty", 
   page,
 }) => {
   await page.goto("/");
-  await page
-    .getByRole("button", { name: "Add to demo bag", exact: true })
-    .click();
+  await page.getByRole("button", { name: "Add to bag", exact: true }).click();
   await expect(page.locator("#size-error")).toBeVisible();
   await expect(page.locator("#size-error")).not.toBeEmpty();
   await expect(page.locator("#bag-count")).toHaveText("0");
@@ -18,19 +16,13 @@ test("positive: a shopper can choose sizes, add items, and empty the demo bag", 
 }) => {
   await page.goto("/");
   await page.locator('input[name="size"][value="M"]').check();
-  await page
-    .getByRole("button", { name: "Add to demo bag", exact: true })
-    .click();
+  await page.getByRole("button", { name: "Add to bag", exact: true }).click();
   await expect(page.locator("#bag-count")).toHaveText("1");
   await expect(page.locator("#bag-status")).toContainText("M");
   await page.locator('input[name="size"][value="L"]').check();
-  await page
-    .getByRole("button", { name: "Add to demo bag", exact: true })
-    .click();
+  await page.getByRole("button", { name: "Add to bag", exact: true }).click();
   await expect(page.locator("#bag-count")).toHaveText("2");
-  await page
-    .getByRole("button", { name: "Empty demo bag", exact: true })
-    .click();
+  await page.getByRole("button", { name: "Empty bag", exact: true }).click();
   await expect(page.locator("#bag-count")).toHaveText("0");
   await page.reload();
   await expect(page.locator("#bag-count")).toHaveText("0");
@@ -72,6 +64,9 @@ test("storefront navigation links to the size finder instead of the style guide"
         name: "Find your size",
       }),
   ).toHaveAttribute("href", "size-finder.html");
+  await expect(
+    page.getByRole("navigation", { name: "Main navigation" }).getByRole("link"),
+  ).toHaveCount(2);
   await expect(
     page
       .getByRole("navigation", { name: "Main navigation" })
@@ -137,7 +132,7 @@ test("keyboard: the skip link reaches main and the size controls work without a 
   await expect(page.locator('input[name="size"][value="M"]')).toBeChecked();
   await page.keyboard.press("Tab");
   await expect(
-    page.getByRole("button", { name: "Add to demo bag", exact: true }),
+    page.getByRole("button", { name: "Add to bag", exact: true }),
   ).toBeFocused();
   await page.keyboard.press("Enter");
   await expect(page.locator("#bag-count")).toHaveText("1");

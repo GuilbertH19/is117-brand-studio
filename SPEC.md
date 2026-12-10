@@ -97,7 +97,17 @@ No follow-up is selected. After keeping `BRAND-001`, choose one next cycle: perh
 - The helper asks for a shopper's usual T-shirt size and preferred fit (closer, regular, or relaxed). It suggests a one-step adjustment within the available S–XL range and can carry the suggestion back to the product size selector without adding anything to the demo bag.
 - Height and weight are not collected or used. They do not establish garment dimensions, and the 809 demo has no verified garment size chart. The result is explicitly a general starting point, not an official 809 fit recommendation.
 - Files: `public/size-finder.html`, `public/size-finder.js`, `public/styles.css`, `public/index.html`, `public/shop.js`, `public/research.html`, `public/studio.html`, `public/styleguide.html`, and `tests/browser/studio.spec.js`.
-- Checks and publication: Pending on the `size-001-size-finder` branch; not merged or published yet.
+- Checks: Full `npm run check` passed in GitHub Actions run [#26](https://github.com/GuilbertH19/is117-brand-studio/actions/runs/48569535153). The feature was merged in PR [#11](https://github.com/GuilbertH19/is117-brand-studio/pull/11) and published by Actions run [#27](https://github.com/GuilbertH19/is117-brand-studio/actions/runs/48569938279).
+
+## DESIGN-002 — 809 retail redesign
+
+- Issue: [#12 — Redesign the 809 storefront as a polished retail experience](https://github.com/GuilbertH19/is117-brand-studio/issues/12).
+- Storefront direction: restrained editorial retail layout, open white space, black typography, fine neutral dividers, oversized sans-serif headline with a serif italic accent, and a custom transparent white-shirt illustration.
+- Customer-facing navigation is limited to Shop and Find your size; the course Studio, Research, and style-guide pages remain in the repository but are not presented as shopping destinations.
+- The product remains a single white T-shirt with S–XL demo choices, a clearly labeled fictional sample price, and no checkout/payment. The bag still resets when the page reloads.
+- The size helper matches the new visual system and retains the provisional usual-size/preferred-fit suggestion. It does not collect weight or claim an official 809 size fit because verified garment measurements are unavailable.
+- Files: `public/index.html`, `public/storefront.css`, `public/size-finder.html`, `public/assets/white-shirt.svg`, `public/shop.js`, `tests/browser/studio.spec.js`, and `tests/browser/development.spec.js`.
+- Validation and deployment: Pending on branch `design-002-809-editorial-refresh`.
 
 ## Review 1 — T-shirt research record
 
