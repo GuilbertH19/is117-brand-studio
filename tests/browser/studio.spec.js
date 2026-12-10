@@ -85,7 +85,9 @@ test("size finder suggests from usual size and preferred fit, then carries it to
   page,
 }) => {
   await page.goto("/size-finder.html");
-  await page.getByLabel("What T-shirt size usually fits you?").selectOption("M");
+  await page
+    .getByLabel("What T-shirt size usually fits you?")
+    .selectOption("M");
   await page
     .getByLabel("How do you prefer your T-shirts to fit?")
     .selectOption("relaxed");
