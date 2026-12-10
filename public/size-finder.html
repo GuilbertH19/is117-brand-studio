@@ -25,10 +25,7 @@
       /></a>
       <nav class="main-nav" aria-label="Main navigation">
         <a class="nav-link" href="index.html">Shop</a>
-        <a
-          class="nav-link"
-          href="size-finder.html"
-          aria-current="page"
+        <a class="nav-link" href="size-finder.html" aria-current="page"
           >Find your size</a
         >
         <a class="nav-link" href="studio.html"
@@ -65,7 +62,9 @@
 
           <form id="size-finder-form" class="finder-form" novalidate>
             <div class="finder-field">
-              <label for="usual-size">What T-shirt size usually fits you?</label>
+              <label for="usual-size"
+                >What T-shirt size usually fits you?</label
+              >
               <select id="usual-size" name="usualSize" required>
                 <option value="">Choose your usual size</option>
                 <option value="S">Small (S)</option>
@@ -76,7 +75,9 @@
             </div>
 
             <div class="finder-field">
-              <label for="fit-preference">How do you prefer your T-shirts to fit?</label>
+              <label for="fit-preference"
+                >How do you prefer your T-shirts to fit?</label
+              >
               <select id="fit-preference" name="fitPreference" required>
                 <option value="">Choose your preferred fit</option>
                 <option value="closer">Closer to the body</option>
@@ -86,14 +87,22 @@
             </div>
 
             <p id="size-finder-error" class="field-error" role="alert" hidden>
-              Choose your usual size and preferred fit to see a starting suggestion.
+              Choose your usual size and preferred fit to see a starting
+              suggestion.
             </p>
             <button class="button button-primary finder-submit" type="submit">
               Suggest a starting size <span aria-hidden="true">↗</span>
             </button>
           </form>
 
-          <div id="size-finder-result" class="finder-result" role="status" aria-live="polite" aria-atomic="true" hidden>
+          <div
+            id="size-finder-result"
+            class="finder-result"
+            role="status"
+            aria-live="polite"
+            aria-atomic="true"
+            hidden
+          >
             <p class="eyebrow">Your starting suggestion</p>
             <p id="recommendation-size" class="recommendation-size"></p>
             <p id="recommendation-note" class="recommendation-note"></p>
