@@ -285,7 +285,7 @@
   border-color: var(--retail-black);
 }
 
-.retail-product-form .size-option input:checked + span {
+.retail-product-form .size-option input:checked + :last-child {
   border-color: var(--retail-black);
   background: var(--retail-black);
   color: #fff;
