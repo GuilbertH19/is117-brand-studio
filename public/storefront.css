@@ -1,7 +1,7 @@
 /* 809 retail experience — quiet typography, open space and precise details. */
 :root {
   --retail-black: #111;
-  --retail-gray: #777;
+  --retail-gray: #707070;
   --retail-line: #e5e5e5;
   --retail-paper: #fff;
   --retail-soft: #f8f8f7;
@@ -150,7 +150,7 @@
   right: 22px;
   bottom: 19px;
   z-index: 2;
-  color: #999;
+  color: #707070;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 14px;
   font-style: italic;
@@ -368,7 +368,7 @@
 
 .retail-disclaimer {
   margin-top: 14px;
-  color: #858585;
+  color: #707070;
   font-size: 10px;
   line-height: 1.65;
 }
@@ -394,7 +394,7 @@
 }
 
 .retail-statement h2 em {
-  color: #777;
+  color: #707070;
 }
 
 .retail-text-link {
@@ -455,7 +455,7 @@
 }
 
 .retail-clear-button:disabled {
-  color: #999;
+  color: #707070;
   cursor: default;
 }
 
@@ -527,7 +527,7 @@
 }
 
 .fit-hero h1 em {
-  color: #777;
+  color: #707070;
 }
 
 .fit-hero-copy {
