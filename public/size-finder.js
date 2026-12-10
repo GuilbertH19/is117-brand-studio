@@ -28,9 +28,7 @@
       "This is a general starting point based on your usual size and fit preference. It is not verified against 809 garment measurements.";
     if (adjustment !== 0 && suggestedIndex === currentIndex) {
       note +=
-        fit === "closer"
-          ? " The suggested adjustment is outside the sizes currently offered, so the helper keeps your usual size."
-          : " The suggested adjustment is outside the sizes currently offered, so the helper keeps your usual size.";
+        " The requested adjustment is outside the sizes currently offered, so the helper keeps your usual size.";
     } else if (adjustment > 0) {
       note =
         "For a more relaxed feel, this helper moves one step up from your usual size. This is a general starting point, not an official 809 fit guarantee.";
