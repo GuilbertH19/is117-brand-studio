@@ -27,6 +27,11 @@ jobs:
           css = css.replace(/^\.bag-items \{/m, '.bag-page .bag-items {');
           css = css.replace('.bag-product-details > p {', '.bag-page .bag-product-details > p {');
           css = css.replace('.bag-quantity span {', '.bag-layout .bag-quantity span {');
+          const linkRule = css.match(/\.bag-page \.bag-page-heading > a \{\s*margin-bottom: 7px;\s*\}\s*/);
+          if (linkRule) {
+            css = css.replace(linkRule[0], '');
+            css = css.replace('.retail-footer-inner > a:last-child {', linkRule[0] + '\n.retail-footer-inner > a:last-child {');
+          }
           writeFileSync(path, css);
           NODE
       - run: npx stylelint public/storefront.css --fix
