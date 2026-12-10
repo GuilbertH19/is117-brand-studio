@@ -15,10 +15,7 @@
 
   const getSuggestion = (size, fit) => {
     const currentIndex = availableSizes.indexOf(size);
-    if (
-      currentIndex < 0 ||
-      !["closer", "regular", "relaxed"].includes(fit)
-    ) {
+    if (currentIndex < 0 || !["closer", "regular", "relaxed"].includes(fit)) {
       return null;
     }
 
