@@ -9,6 +9,7 @@
     <link rel="icon" href="data:," />
     <link rel="stylesheet" href="styles.css" />
     <link rel="stylesheet" href="storefront.css" />
+    <script src="bag-store.js" defer></script>
     <script src="shop.js" defer></script>
   </head>
   <body class="retail-body">
@@ -19,14 +20,12 @@
         <img src="assets/wordmark.svg" alt="809" width="112" height="20" />
       </a>
       <nav class="retail-nav" aria-label="Main navigation">
-        <a class="retail-nav-link" href="index.html" aria-current="page"
-          >Shop</a
-        >
+        <a class="retail-nav-link" href="index.html" aria-current="page">Shop</a>
         <a class="retail-nav-link" href="size-finder.html">Find your size</a>
       </nav>
-      <a class="retail-bag" href="#demo-bag" aria-label="View demo bag">
+      <a class="retail-bag" href="bag.html" aria-label="View bag">
         <span>Bag</span>
-        <span id="bag-count" class="retail-bag-count">0</span>
+        <span id="bag-count" class="retail-bag-count" data-bag-count>0</span>
       </a>
     </header>
 
@@ -104,6 +103,10 @@
             <button class="retail-add-button" type="submit">
               Add to bag <span aria-hidden="true">↗</span>
             </button>
+            <p id="bag-status" class="retail-bag-status" role="status" aria-live="polite" aria-atomic="true" hidden>
+              <span id="bag-status-text"></span>
+              <a href="bag.html">View your bag ↗</a>
+            </p>
           </form>
 
           <p class="retail-size-prompt">
@@ -144,48 +147,11 @@
           </a>
         </div>
       </section>
-
-      <section
-        id="demo-bag"
-        class="retail-bag-section wrap"
-        aria-labelledby="bag-title"
-      >
-        <div class="retail-bag-heading">
-          <p class="retail-kicker">YOUR SELECTION</p>
-          <h2 id="bag-title">The bag.</h2>
-        </div>
-        <div class="retail-bag-content">
-          <p
-            id="bag-status"
-            class="bag-message"
-            role="status"
-            aria-live="polite"
-            aria-atomic="true"
-          >
-            Your bag is empty. Choose a size to try the interaction.
-          </p>
-          <ul id="bag-items" class="bag-items"></ul>
-          <button
-            id="clear-bag"
-            class="retail-clear-button"
-            type="button"
-            disabled
-          >
-            Empty bag
-          </button>
-          <p class="retail-bag-note">
-            This prototype bag resets when the page reloads. There is no
-            checkout.
-          </p>
-        </div>
-      </section>
     </main>
 
     <footer class="retail-footer">
       <div class="wrap retail-footer-inner">
-        <a class="retail-footer-mark" href="index.html" aria-label="809 home"
-          >809</a
-        >
+        <a class="retail-footer-mark" href="index.html" aria-label="809 home">809</a>
         <p>ONE COLOR. ONE ESSENTIAL.</p>
         <a href="size-finder.html">Find your size ↗</a>
       </div>
