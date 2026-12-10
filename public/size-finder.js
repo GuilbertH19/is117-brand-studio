@@ -15,7 +15,12 @@
 
   const getSuggestion = (size, fit) => {
     const currentIndex = availableSizes.indexOf(size);
-    if (currentIndex < 0) return null;
+    if (
+      currentIndex < 0 ||
+      !["closer", "regular", "relaxed"].includes(fit)
+    ) {
+      return null;
+    }
 
     const adjustment = fit === "closer" ? -1 : fit === "relaxed" ? 1 : 0;
     const suggestedIndex = Math.max(
