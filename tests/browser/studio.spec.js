@@ -73,6 +73,9 @@ test("storefront navigation links to the size finder instead of the style guide"
       }),
   ).toHaveAttribute("href", "size-finder.html");
   await expect(
+    page.getByRole("navigation", { name: "Main navigation" }).getByRole("link"),
+  ).toHaveCount(2);
+  await expect(
     page
       .getByRole("navigation", { name: "Main navigation" })
       .getByRole("link", {
