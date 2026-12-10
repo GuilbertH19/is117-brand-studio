@@ -90,6 +90,15 @@ Write a short result and link only evidence that exists. A passing browser check
 
 No follow-up is selected. After keeping `BRAND-001`, choose one next cycle: perhaps a brand story, a supported fit guide, or richer demo-bag behavior. Agree its scope and add one new spec ID at that time.
 
+## SIZE-001 — provisional size finder
+
+- Issue: [#10 — Replace the style guide nav with a size finder](https://github.com/GuilbertH19/is117-brand-studio/issues/10).
+- Customer-facing navigation now links to `public/size-finder.html` instead of the live style guide. The live style guide file remains in the project as an internal course artifact.
+- The helper asks for a shopper's usual T-shirt size and preferred fit (closer, regular, or relaxed). It suggests a one-step adjustment within the available S–XL range and can carry the suggestion back to the product size selector without adding anything to the demo bag.
+- Height and weight are not collected or used. They do not establish garment dimensions, and the 809 demo has no verified garment size chart. The result is explicitly a general starting point, not an official 809 fit recommendation.
+- Files: `public/size-finder.html`, `public/size-finder.js`, `public/styles.css`, `public/index.html`, `public/shop.js`, `public/research.html`, `public/studio.html`, `public/styleguide.html`, and `tests/browser/studio.spec.js`.
+- Checks and publication: Pending on the `size-001-size-finder` branch; not merged or published yet.
+
 ## Review 1 — T-shirt research record
 
 - Research page: [public/research.html](public/research.html) (linked from the demo storefront navigation).
