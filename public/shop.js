@@ -69,6 +69,8 @@
       row.append(image, details, right); items.append(row);
     });
     if (subtotal) subtotal.textContent = money(count() * PRICE);
+    const totalNote = document.querySelector("#bag-total-note");
+    if (totalNote) totalNote.textContent = money(count() * PRICE);
   };
 
   const form = document.querySelector("#product-form");
