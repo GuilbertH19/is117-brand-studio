@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Your 809 shopping bag." />
+    <meta name="theme-color" content="#ffffff" />
+    <title>Your Bag — 809</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="storefront.css" />
+    <script src="shop.js" defer></script>
+  </head>
+  <body class="retail-body">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="retail-header wrap">
+      <a class="retail-wordmark" href="index.html" aria-label="809 home"><img src="assets/wordmark.svg" alt="809" width="112" height="20" /></a>
+      <nav class="retail-nav" aria-label="Main navigation">
+        <a class="retail-nav-link" href="index.html">Shop</a>
+        <a class="retail-nav-link" href="size-finder.html">Find your size</a>
+      </nav>
+      <a class="retail-bag" href="bag.html" aria-current="page" aria-label="Shopping bag">
+        <span>Bag</span><span id="bag-count" class="retail-bag-count">0</span>
+      </a>
+    </header>
+    <main id="main" class="wrap bag-page">
+      <div class="bag-page-heading">
+        <div><p class="retail-kicker">809 / YOUR SELECTION</p><h1>Your bag<span>.</span></h1></div>
+        <a class="retail-text-link" href="index.html">Continue shopping ↗</a>
+      </div>
+      <p id="bag-status" class="bag-status" role="status" aria-live="polite">Your bag is currently empty.</p>
+      <section id="bag-empty" class="bag-empty" aria-labelledby="empty-title">
+        <p class="retail-kicker">NOTHING HERE — YET</p><h2 id="empty-title">A clean start.</h2>
+        <p>Your next everyday essential is one step away.</p>
+        <a class="retail-add-button bag-shop-link" href="index.html">Explore the 809 tee <span aria-hidden="true">↗</span></a>
+      </section>
+      <section id="bag-layout" class="bag-layout" hidden aria-label="Shopping bag and order summary">
+        <div class="bag-list-column">
+          <div class="bag-list-heading"><span>ITEM</span><span>PRICE</span></div>
+          <ul id="bag-items" class="bag-items"></ul>
+          <button id="clear-bag" class="retail-clear-button" type="button">Remove all items</button>
+        </div>
+        <aside class="bag-summary" aria-labelledby="summary-title">
+          <h2 id="summary-title">Order summary</h2>
+          <div class="bag-summary-line"><span>Subtotal</span><strong id="bag-subtotal">$0.00</strong></div>
+          <div class="bag-summary-line"><span>Shipping</span><span>Calculated at checkout</span></div>
+          <div class="bag-summary-line bag-total"><span>Total</span><strong id="bag-total-note">See subtotal</strong></div>
+          <button id="demo-checkout" class="retail-add-button bag-checkout" type="button">Continue to checkout <span aria-hidden="true">↗</span></button>
+          <p id="checkout-notice" class="bag-demo-note" role="status">Demo only. No payment or order will be processed.</p>
+          <p class="bag-demo-note">The displayed $28 price is fictional and used only for this class prototype.</p>
+        </aside>
+      </section>
+    </main>
+    <footer class="retail-footer"><div class="wrap retail-footer-inner"><a class="retail-footer-mark" href="index.html" aria-label="809 home">809</a><p>ONE COLOR. ONE ESSENTIAL.</p><a href="size-finder.html">Find your size ↗</a></div></footer>
+  </body>
+</html>
