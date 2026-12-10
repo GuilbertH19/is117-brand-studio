@@ -51,7 +51,9 @@ test("size finder still requires a fit preference when a usual size is selected"
   page,
 }) => {
   await page.goto("/size-finder.html");
-  await page.getByLabel("What T-shirt size usually fits you?").selectOption("M");
+  await page
+    .getByLabel("What T-shirt size usually fits you?")
+    .selectOption("M");
   await page
     .getByRole("button", { name: "Suggest a starting size", exact: false })
     .click();
@@ -64,14 +66,18 @@ test("storefront navigation links to the size finder instead of the style guide"
 }) => {
   await page.goto("/");
   await expect(
-    page.getByRole("navigation", { name: "Main navigation" }).getByRole("link", {
-      name: "Find your size",
-    }),
+    page
+      .getByRole("navigation", { name: "Main navigation" })
+      .getByRole("link", {
+        name: "Find your size",
+      }),
   ).toHaveAttribute("href", "size-finder.html");
   await expect(
-    page.getByRole("navigation", { name: "Main navigation" }).getByRole("link", {
-      name: "Style guide",
-    }),
+    page
+      .getByRole("navigation", { name: "Main navigation" })
+      .getByRole("link", {
+        name: "Style guide",
+      }),
   ).toHaveCount(0);
 });
 
@@ -99,7 +105,9 @@ test("size finder keeps the usual size when a requested adjustment exceeds the a
   page,
 }) => {
   await page.goto("/size-finder.html");
-  await page.getByLabel("What T-shirt size usually fits you?").selectOption("S");
+  await page
+    .getByLabel("What T-shirt size usually fits you?")
+    .selectOption("S");
   await page
     .getByLabel("How do you prefer your T-shirts to fit?")
     .selectOption("closer");
@@ -133,7 +141,12 @@ test("keyboard: the skip link reaches main and the size controls work without a 
   await expect(page.locator("#bag-count")).toHaveText("1");
 });
 
-for (const route of ["/", "/size-finder.html", "/styleguide.html", "/studio.html"]) {
+for (const route of [
+  "/",
+  "/size-finder.html",
+  "/styleguide.html",
+  "/studio.html",
+]) {
   test(`page integrity and automated accessibility: ${route}`, async ({
     page,
   }) => {
