@@ -270,7 +270,7 @@
   margin-top: 15px;
 }
 
-.retail-product-form .size-option span {
+.retail-product-form .size-option > :last-child {
   min-height: 49px;
   border-color: #dedede;
   background: #fff;
@@ -281,14 +281,14 @@
     border-color 160ms ease;
 }
 
+.retail-product-form .size-option:hover span {
+  border-color: var(--retail-black);
+}
+
 .retail-product-form .size-option input:checked + span {
   border-color: var(--retail-black);
   background: var(--retail-black);
   color: #fff;
-}
-
-.retail-product-form .size-option:hover span {
-  border-color: var(--retail-black);
 }
 
 .retail-product-form .field-error {
