@@ -19,8 +19,6 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - name: Temporary formatter diagnosis
-        run: npx prettier --write public/index.html public/styleguide.html && git diff -- public/index.html public/styleguide.html
       - run: npx playwright install --with-deps chromium
       - run: npm run check
 
