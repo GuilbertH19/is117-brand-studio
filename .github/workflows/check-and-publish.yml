@@ -19,6 +19,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Temporary test format report
+        run: npx prettier --write tests/browser/studio.spec.js && git diff -- tests/browser/studio.spec.js
       - run: npx playwright install --with-deps chromium
       - run: npm run check
 
