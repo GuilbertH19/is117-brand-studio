@@ -31,7 +31,7 @@ The primary need guides the page. Give the secondary card one contrasting need t
 
 | Decision                                 | Agreement      |
 | ---------------------------------------- | -------------- |
-| Brand name                               | Not chosen yet |
+| Brand name                               | 809            |
 | One-sentence promise                     | Not chosen yet |
 | Primary archetype: the brand's character | Not chosen yet |
 | Three voice traits                       | Not chosen yet |
